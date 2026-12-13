@@ -1,4 +1,3 @@
-Seebeck Effect and Peltier Module Characterization: Flame, Heated Area and Sunlight Studies
 # Seebeck Effect and Peltier Module Characterization
 
 Bachelor of Physics project report, Department of Physics, Christ College
@@ -6,7 +5,10 @@ Bachelor of Physics project report, Department of Physics, Christ College
 Supervisor: Aswathi P V.
 
 The project verifies the Seebeck effect with simple metal junctions and
-characterizes a Peltier module as a heat-to-voltage generator.
+characterizes a Peltier module as a heat-to-voltage generator, using a
+flame, heated-area masks and focused sunlight as heat sources.
+
+The full report is in [`report/shaun_bsc.pdf`](report/shaun_bsc.pdf).
 
 ## Experiments
 
@@ -50,6 +52,13 @@ Main observations:
 - A smaller heated opening gave a lower voltage.
 - Sunlight output peaked at 2 PM and fell by 4 PM.
 
+## Plots
+
+| | |
+|---|---|
+| ![Seebeck effect](plots/seebeck.png) | ![Flame zones](plots/flame_zones.png) |
+| ![Heated area](plots/heated_area.png) | ![Sunlight](plots/sunlight.png) |
+
 ## Background
 
 - Seebeck effect: a temperature difference across a conductor gives an
@@ -63,6 +72,8 @@ Main observations:
 
 ## Reproduce the plots
 
+The voltage readings from the report are stored in the script itself.
+
 ```bash
 pip install matplotlib
 python scripts/plot_data.py
@@ -74,10 +85,14 @@ Plots are saved in `plots/`.
 
 ```
 ├── README.md
+├── LICENSE
 ├── report/shaun_bsc.pdf
 ├── scripts/plot_data.py
-├── plots/           # generated figures
-└── LICENSE
+└── plots/
+    ├── seebeck.png
+    ├── flame_zones.png
+    ├── heated_area.png
+    └── sunlight.png
 ```
 
 ## Limitations
@@ -89,7 +104,17 @@ Plots are saved in `plots/`.
   are last readings, not steady-state values.
 - Heat input (flame distance, lens focus, ambient conditions) was not
   controlled or quantified.
+- Sunlight voltages depend on weather and sky conditions on the day,
+  which were not recorded.
+- Some explanations in the report (for example the strip-versus-rod
+  difference and the 25 m versus ground difference) are qualitative and
+  were not tested directly.
+
+## Author
+
+Shaun Shoby, Department of Physics, Christ College (Autonomous)
+Irinjalakuda.
 
 ## License
 
-Code: MIT. Report text: CC BY-SA 4.0 (see note in the upload checklist).
+Released under the MIT License (see `LICENSE`).
